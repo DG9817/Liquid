@@ -2,7 +2,6 @@
   "required": true,
   "package": "dev.liquid.mixin",
   "compatibilityLevel": "JAVA_25",
-  "client": ["ParticleEngineMixin"],
+  "client": ["ParticleEngineMixin", "OptionsMixin", "MinecraftMixin"],
   "injectors": { "defaultRequire": 1 }
 }
-

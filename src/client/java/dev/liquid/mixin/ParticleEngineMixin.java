@@ -13,9 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public abstract class ParticleEngineMixin {
     @Inject(method = "createParticle", at = @At("HEAD"), cancellable = true)
     private void liquid$budget(ParticleOptions options, double x, double y, double z,
-                               double vx, double vy, double vz,
-                               CallbackInfoReturnable<Particle> cir) {
-        if (ParticleBudget.shouldSkip(options)) cir.setReturnValue(null);
+            double dx, double dy, double dz, CallbackInfoReturnable<Particle> cir) {
+        if (!ParticleBudget.allow(options)) cir.setReturnValue(null);
     }
 }
-

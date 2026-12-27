@@ -3,16 +3,15 @@
   "id": "liquid",
   "version": "${version}",
   "name": "Liquid",
-  "description": "Client performance controls and cosmetic particle budgeting for Minecraft.",
-  "license": "MIT",
+  "icon": "assets/liquid/icon.png",
+  "description": "Client performance controls, FPS monitoring and video profiles.",
   "environment": "client",
+  "license": "MIT",
   "entrypoints": { "client": ["dev.liquid.LiquidClient"] },
   "mixins": ["liquid.mixins.json"],
   "depends": {
-    "fabricloader": ">=0.16.0",
+    "fabricloader": ">=0.20.1",
     "minecraft": "26.4.1",
-    "java": ">=25",
-    "fabric-api": "*"
+    "java": ">=25"
   }
 }
-
